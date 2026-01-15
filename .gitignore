@@ -1,0 +1,18 @@
+# --- CLion Specific ---
+.idea/
+cmake-build-*/
+
+# --- Python Build Artifacts ---
+build/
+dist/
+*.egg-info/
+__pycache__/
+
+# --- Compiled C Extension (Do not track these!) ---
+*.pyd
+*.so
+*.dll
+
+# --- Virtual Environments (If you use one) ---
+venv/
+.venv/
